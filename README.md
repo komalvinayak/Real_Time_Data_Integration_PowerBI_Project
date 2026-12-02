@@ -9,6 +9,12 @@ The project follows a complete ETL pipeline - data is extracted via REST API, tr
 
 ---
 
+![Dashboard1](screenshots/Dashboard1.png)
+
+---
+
+![Dashboard2](screenshots/Dashboard2.png)
+
 ## Real-Time Data Integration Architecture
 
 ```
@@ -61,11 +67,7 @@ Ajmer, Goa, Hyderabad, Lucknow, Mumbai, Noida, Pune
 4 core tables connected through the Locations table as the central reference:
 
 ```
-              Locations
-            (1)  |  (1)  (1)
-             /   |        \
-           (*)  (*)       (*)
-        Current  Forecast_Day  Forecast_Hour
+![Model](screenshots/Model.png)
 ```
 
 **Tables:**
@@ -108,6 +110,8 @@ Note: Individual city tables (Mumbai, Goa, Hyderabad, etc.) and Weather_Data are
 **Chance of Rain**
 - Stacked bar chart across days
 - Conditional formatting - orange highlight on high-risk days
+  
+![Publish](screenshots/Publish.png)
 
 ---
 ## Features
@@ -147,14 +151,13 @@ This project demonstrates:
 6. Click Close and Apply
 7. Click Refresh to pull live data
 
-Note: The free WeatherAPI plan returns 3 days of forecast data. A paid plan extends this to 7 to 14 days.
-
 ---
 
 
-## File Structure
+## Repository Structure
 
 ```
 Weather_Dashboard.pbix      Main Power BI report file
 README.md                   Project documentation
+screenshot                  Screenshots
 ```
