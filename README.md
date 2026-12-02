@@ -1,5 +1,4 @@
 # Weather Dashboard - Power BI | Real-Time Data Integration
----
 
 ## Overview
 
